@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-30T17:56:20+00:00",
+  "generatedAt": "2026-12-07T15:51:27+00:00",
   "source": "web",
   "sectors": {
     "aracruz": {
       "label": "Setor Aracruz",
-      "source_url": "https://www.cordialturismo.com.br/portal/downloads/temp/horario_cordial_26_09_2026.pdf",
+      "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6357",
       "trip_count": 680,
-      "text_hash": "e561bc8d8a69",
+      "text_hash": "532519425de2",
       "trips": [
         {
           "sector": "aracruz",
@@ -32,7 +32,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "004",
+          "line": "001",
           "origin": "Aracruz",
           "destination": "Mar Azul",
           "time": "05:40",
@@ -47,7 +47,7 @@
           "school_only": false,
           "note": null,
           "raw_section": "ARACRUZ X PRAIA FORMOSA VIA IRAJÁ - SEGUNDA A SEXTA",
-          "raw_line": "004 05:40 Aracruz X Mar Azul Coqueiral",
+          "raw_line": "001 05:40 Aracruz X Mar Azul Coqueiral",
           "sector_label": "Setor Aracruz",
           "id": "ar-00001"
         },
@@ -95,7 +95,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "004",
+          "line": "001",
           "origin": "Aracruz",
           "destination": "Sauê",
           "time": "10:20",
@@ -110,7 +110,7 @@
           "school_only": false,
           "note": null,
           "raw_section": "ARACRUZ X PRAIA FORMOSA VIA IRAJÁ - SEGUNDA A SEXTA",
-          "raw_line": "004 10:20 Aracruz X Sauê -",
+          "raw_line": "001 10:20 Aracruz X Sauê -",
           "sector_label": "Setor Aracruz",
           "id": "ar-00004"
         },
@@ -410,7 +410,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "004",
+          "line": "001",
           "origin": "Mar Azul",
           "destination": "Aracruz",
           "time": "06:30",
@@ -425,7 +425,7 @@
           "school_only": false,
           "note": null,
           "raw_section": "PRAIA FORMOSA X ARACRUZ VIA IRAJÁ - SEGUNDA A SEXTA",
-          "raw_line": "004 06:30 Mar Azul X Aracruz Sauê + Coqueiral + Shopping",
+          "raw_line": "001 06:30 Mar Azul X Aracruz Sauê + Coqueiral + Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00019"
         },
@@ -515,7 +515,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "004",
+          "line": "001",
           "origin": "Sauê",
           "destination": "Aracruz",
           "time": "12:00",
@@ -530,7 +530,7 @@
           "school_only": true,
           "note": null,
           "raw_section": "PRAIA FORMOSA X ARACRUZ VIA IRAJÁ - SEGUNDA A SEXTA",
-          "raw_line": "004 12:00* Sauê X Aracruz Coqueiral Primo Bitti + Shopping",
+          "raw_line": "001 12:00* Sauê X Aracruz Coqueiral Primo Bitti + Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00024"
         },
@@ -1567,11 +1567,11 @@
             "thu",
             "fri"
           ],
-          "via": "(direto Fora de Barra do Sahy) + (direto, Fora da",
+          "via": "(direto Fora de Barra do Sahy) + (direto, Fora da Fábrica)",
           "school_only": false,
           "note": null,
-          "raw_section": null,
-          "raw_line": "002 05:20 Santa Cruz X Aracruz Coqueiral + (Direto Fora de Barra do Sahy) + (Direto, Fora da",
+          "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SEGUNDA A SEXTA",
+          "raw_line": "002 05:20 Santa Cruz X Aracruz Coqueiral + (Direto Fora de Barra do Sahy) + (Direto, Fora da Fábrica)",
           "sector_label": "Setor Aracruz",
           "id": "ar-00077"
         },
@@ -2080,16 +2080,12 @@
           "destination": "Aracruz",
           "time": "06:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra do Sahy + Fábrica",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
           "raw_line": "002 06:10 Praia dos Padres X Aracruz Barra do Sahy + Fábrica",
           "sector_label": "Setor Aracruz",
           "id": "ar-00103"
@@ -2101,16 +2097,12 @@
           "destination": "Aracruz",
           "time": "07:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra do Sahy + Fábrica",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
           "raw_line": "002 07:40 Barra do Sahy X Aracruz Barra do Sahy + Fábrica",
           "sector_label": "Setor Aracruz",
           "id": "ar-00104"
@@ -2122,16 +2114,12 @@
           "destination": "Aracruz",
           "time": "10:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra do Sahy + Fábrica",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
           "raw_line": "002 10:40 Barra do Sahy X Aracruz Barra do Sahy + Fábrica",
           "sector_label": "Setor Aracruz",
           "id": "ar-00105"
@@ -2143,16 +2131,12 @@
           "destination": "Aracruz",
           "time": "13:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra do Sahy + Fábrica",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
           "raw_line": "002 13:10 Coqueiral X Aracruz Barra do Sahy + Fábrica",
           "sector_label": "Setor Aracruz",
           "id": "ar-00106"
@@ -2164,16 +2148,12 @@
           "destination": "Aracruz",
           "time": "15:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra do Sahy + Fábrica",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
           "raw_line": "002 15:10 Coqueiral X Aracruz Barra do Sahy + Fábrica",
           "sector_label": "Setor Aracruz",
           "id": "ar-00107"
@@ -3078,11 +3058,11 @@
             "thu",
             "fri"
           ],
-          "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal",
+          "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal da Fábrica)",
           "school_only": false,
           "note": null,
           "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
-          "raw_line": "003 18:10 Aracruz X Vila do Riacho Direto Não passa na Barra (Portaria leste e Portaria Principal",
+          "raw_line": "003 18:10 Aracruz X Vila do Riacho Direto Não passa na Barra (Portaria leste e Portaria Principal da Fábrica)",
           "sector_label": "Setor Aracruz",
           "id": "ar-00151"
         },
@@ -3093,12 +3073,16 @@
           "destination": "Vila do Riacho",
           "time": "18:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
           "raw_line": "003 18:40 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00152"
@@ -3110,12 +3094,16 @@
           "destination": "Vila do Riacho",
           "time": "19:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
           "raw_line": "003 19:40 Aracruz X Vila do Riacho São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00153"
@@ -3127,12 +3115,16 @@
           "destination": "Vila do Riacho",
           "time": "21:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
           "raw_line": "003 21:40 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00154"
@@ -3144,12 +3136,16 @@
           "destination": "Vila do Riacho",
           "time": "22:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Premier + Ifes + Barra",
           "school_only": true,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
           "raw_line": "003 22:30* Aracruz X Vila do Riacho Premier + IFES + Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00155"
@@ -3161,12 +3157,16 @@
           "destination": "Vila do Riacho",
           "time": "22:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
           "raw_line": "003 22:40 Aracruz X Vila do Riacho São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00156"
@@ -3226,11 +3226,11 @@
             "thu",
             "fri"
           ],
-          "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal",
+          "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal da Fábrica)",
           "school_only": false,
           "note": null,
           "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
-          "raw_line": "003 05:20 Comboios Vila do Riacho X Aracruz Direto Não passa na Barra (Portaria leste e Portaria Principal",
+          "raw_line": "003 05:20 Comboios Vila do Riacho X Aracruz Direto Não passa na Barra (Portaria leste e Portaria Principal da Fábrica)",
           "sector_label": "Setor Aracruz",
           "id": "ar-00159"
         },
@@ -3241,12 +3241,16 @@
           "destination": "Aracruz",
           "time": "06:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 06:00 Barra do Riacho X Aracruz São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00160"
@@ -3258,12 +3262,16 @@
           "destination": "Aracruz",
           "time": "06:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": true,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 06:00* Barra do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00161"
@@ -3275,12 +3283,16 @@
           "destination": "Aracruz",
           "time": "06:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 06:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00162"
@@ -3292,12 +3304,16 @@
           "destination": "Aracruz",
           "time": "07:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 07:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00163"
@@ -3309,12 +3325,16 @@
           "destination": "Aracruz",
           "time": "07:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 07:20 Barra do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00164"
@@ -3326,12 +3346,16 @@
           "destination": "Aracruz",
           "time": "07:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 07:30 Vila do Riacho X Aracruz São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00165"
@@ -3343,12 +3367,16 @@
           "destination": "Aracruz",
           "time": "08:10",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 08:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00166"
@@ -3360,12 +3388,16 @@
           "destination": "Aracruz",
           "time": "09:10",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 09:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00167"
@@ -3377,12 +3409,16 @@
           "destination": "Aracruz",
           "time": "10:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 10:30 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00168"
@@ -3394,12 +3430,16 @@
           "destination": "Aracruz",
           "time": "10:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 10:40 Barra do Riacho X Aracruz São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00169"
@@ -3411,12 +3451,16 @@
           "destination": "Aracruz",
           "time": "11:10",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 11:10 Vila do Riacho X Aracruz São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00170"
@@ -3428,12 +3472,16 @@
           "destination": "Aracruz",
           "time": "12:10",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 12:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00171"
@@ -3445,12 +3493,16 @@
           "destination": "Aracruz",
           "time": "13:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": true,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 13:00* Barra do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00172"
@@ -3462,12 +3514,16 @@
           "destination": "Aracruz",
           "time": "13:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": true,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 13:00* Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00173"
@@ -3479,12 +3535,16 @@
           "destination": "Aracruz",
           "time": "13:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 13:30 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00174"
@@ -3496,12 +3556,16 @@
           "destination": "Aracruz",
           "time": "14:35",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 14:35 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00175"
@@ -3513,12 +3577,16 @@
           "destination": "Aracruz",
           "time": "15:10",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 15:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00176"
@@ -3530,12 +3598,16 @@
           "destination": "Aracruz",
           "time": "16:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 16:00 Vila do Riacho X Aracruz São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00177"
@@ -3547,12 +3619,16 @@
           "destination": "Aracruz",
           "time": "16:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 16:30 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00178"
@@ -3564,12 +3640,16 @@
           "destination": "Aracruz",
           "time": "17:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 17:30 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00179"
@@ -3581,12 +3661,16 @@
           "destination": "Aracruz",
           "time": "17:45",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "São Pedro",
           "school_only": true,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 17:45* Barra do Riacho X Aracruz São Pedro",
           "sector_label": "Setor Aracruz",
           "id": "ar-00180"
@@ -3598,12 +3682,16 @@
           "destination": "Aracruz",
           "time": "18:10",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 18:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00181"
@@ -3615,13 +3703,16 @@
           "destination": "Aracruz",
           "time": "18:40",
           "days": [
-            "sun",
-            "holiday"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 18:40 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00182"
@@ -3633,13 +3724,16 @@
           "destination": "Aracruz",
           "time": "19:50",
           "days": [
-            "sun",
-            "holiday"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 19:50 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00183"
@@ -3651,13 +3745,16 @@
           "destination": "Aracruz",
           "time": "20:30",
           "days": [
-            "sun",
-            "holiday"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 20:30 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00184"
@@ -3669,13 +3766,16 @@
           "destination": "Aracruz",
           "time": "21:30",
           "days": [
-            "sun",
-            "holiday"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Ifes, Ciclos, Rodoviária",
           "school_only": true,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 21:30* Vila do Riacho X Aracruz IFES, CICLOS, Rodoviária",
           "sector_label": "Setor Aracruz",
           "id": "ar-00185"
@@ -3687,13 +3787,16 @@
           "destination": "Aracruz",
           "time": "22:40",
           "days": [
-            "sun",
-            "holiday"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
           "raw_line": "003 22:40 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00186"
@@ -3705,13 +3808,12 @@
           "destination": "Vila do Riacho",
           "time": "06:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 06:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00187"
@@ -3723,13 +3825,12 @@
           "destination": "Vila do Riacho",
           "time": "07:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 07:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00188"
@@ -3741,13 +3842,12 @@
           "destination": "Vila do Riacho",
           "time": "08:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 08:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00189"
@@ -3759,13 +3859,12 @@
           "destination": "Vila do Riacho",
           "time": "09:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 09:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00190"
@@ -3777,13 +3876,12 @@
           "destination": "Vila do Riacho",
           "time": "11:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 11:30 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00191"
@@ -3795,13 +3893,12 @@
           "destination": "Vila do Riacho",
           "time": "12:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 12:30 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00192"
@@ -3813,13 +3910,12 @@
           "destination": "Vila do Riacho",
           "time": "14:10",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 14:10 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00193"
@@ -3831,13 +3927,12 @@
           "destination": "Vila do Riacho",
           "time": "16:10",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 16:10 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00194"
@@ -3849,13 +3944,12 @@
           "destination": "Vila do Riacho",
           "time": "18:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 18:30 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00195"
@@ -3867,13 +3961,12 @@
           "destination": "Vila do Riacho",
           "time": "21:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 21:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00196"
@@ -3885,13 +3978,12 @@
           "destination": "Vila do Riacho",
           "time": "22:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
           "raw_line": "003 22:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00197"
@@ -3903,16 +3995,12 @@
           "destination": "Aracruz",
           "time": "05:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 05:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00198"
@@ -3924,16 +4012,12 @@
           "destination": "Aracruz",
           "time": "05:45",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 05:45 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00199"
@@ -3945,16 +4029,12 @@
           "destination": "Aracruz",
           "time": "07:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 07:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00200"
@@ -3966,16 +4046,12 @@
           "destination": "Aracruz",
           "time": "08:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 08:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00201"
@@ -3987,16 +4063,12 @@
           "destination": "Aracruz",
           "time": "09:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 09:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00202"
@@ -4008,16 +4080,12 @@
           "destination": "Aracruz",
           "time": "11:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 11:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00203"
@@ -4029,16 +4097,12 @@
           "destination": "Aracruz",
           "time": "13:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 13:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00204"
@@ -4050,16 +4114,12 @@
           "destination": "Aracruz",
           "time": "15:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 15:10 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00205"
@@ -4071,16 +4131,12 @@
           "destination": "Aracruz",
           "time": "17:20",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 17:20 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00206"
@@ -4092,16 +4148,12 @@
           "destination": "Aracruz",
           "time": "20:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 20:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00207"
@@ -4113,16 +4165,12 @@
           "destination": "Aracruz",
           "time": "21:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sat"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
           "raw_line": "003 21:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00208"
@@ -4134,16 +4182,13 @@
           "destination": "Vila do Riacho",
           "time": "07:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
           "raw_line": "003 07:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00209"
@@ -4155,16 +4200,13 @@
           "destination": "Vila do Riacho",
           "time": "09:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
           "raw_line": "003 09:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00210"
@@ -4176,16 +4218,13 @@
           "destination": "Vila do Riacho",
           "time": "12:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
           "raw_line": "003 12:10 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00211"
@@ -4197,16 +4236,13 @@
           "destination": "Vila do Riacho",
           "time": "19:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
           "raw_line": "003 19:00 Aracruz X Vila do Riacho Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00212"
@@ -4218,16 +4254,13 @@
           "destination": "Aracruz",
           "time": "05:50",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
           "raw_line": "003 05:50 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00213"
@@ -4239,16 +4272,13 @@
           "destination": "Aracruz",
           "time": "08:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
           "raw_line": "003 08:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00214"
@@ -4260,16 +4290,13 @@
           "destination": "Aracruz",
           "time": "11:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
           "raw_line": "003 11:00 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00215"
@@ -4281,16 +4308,13 @@
           "destination": "Aracruz",
           "time": "17:30",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Barra",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
           "raw_line": "003 17:30 Vila do Riacho X Aracruz Barra",
           "sector_label": "Setor Aracruz",
           "id": "ar-00216"
@@ -4399,7 +4423,7 @@
         },
         {
           "sector": "aracruz",
-          "line": null,
+          "line": "006",
           "origin": "Pau Brasil",
           "destination": "Aracruz",
           "time": "07:00",
@@ -4414,7 +4438,7 @@
           "school_only": false,
           "note": null,
           "raw_section": null,
-          "raw_line": "07:00 Pau Brasil X Aracruz -",
+          "raw_line": "006 07:00 Pau Brasil X Aracruz -",
           "sector_label": "Setor Aracruz",
           "id": "ar-00223"
         },
@@ -5456,7 +5480,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "017",
+          "line": "016",
           "origin": "Aracruz",
           "destination": "Assentamento",
           "time": "15:30",
@@ -5471,7 +5495,7 @@
           "school_only": false,
           "note": null,
           "raw_section": "ARACRUZ X JACUPEMBA X ASSENTAMENTO - SEGUNDA A SEXTA",
-          "raw_line": "017 15:30 Aracruz X Assentamento Guaraná e Jacupemba",
+          "raw_line": "016 15:30 Aracruz X Assentamento Guaraná e Jacupemba",
           "sector_label": "Setor Aracruz",
           "id": "ar-00276"
         },
@@ -5645,7 +5669,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "017",
+          "line": "016",
           "origin": "Assentamento",
           "destination": "Aracruz",
           "time": "05:20",
@@ -5660,7 +5684,7 @@
           "school_only": false,
           "note": null,
           "raw_section": "ASSENTAMENTO X JACUPEMBA X ARACRUZ - SEGUNDA A SEXTA",
-          "raw_line": "017 05:20 Assentamento X Aracruz Portal+Guaraná+Recanto Feliz",
+          "raw_line": "016 05:20 Assentamento X Aracruz Portal+Guaraná+Recanto Feliz",
           "sector_label": "Setor Aracruz",
           "id": "ar-00285"
         },
@@ -6137,7 +6161,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "017",
+          "line": "016",
           "origin": "Aracruz",
           "destination": "Assentamento",
           "time": "12:00",
@@ -6148,7 +6172,7 @@
           "school_only": false,
           "note": null,
           "raw_section": "ARACRUZ X JACUPEMBA X ASSENTAMENTO - SÁBADO",
-          "raw_line": "017 12:00 Aracruz X Assentamento Guaraná",
+          "raw_line": "016 12:00 Aracruz X Assentamento Guaraná",
           "sector_label": "Setor Aracruz",
           "id": "ar-00309"
         },
@@ -6244,13 +6268,12 @@
           "destination": "Jacupemba",
           "time": "22:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Guaraná",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JACUPEMBA X ASSENTAMENTO - SÁBADO",
           "raw_line": "016 22:00 Aracrux X Jacupemba Guaraná",
           "sector_label": "Setor Aracruz",
           "id": "ar-00315"
@@ -6291,7 +6314,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "017",
+          "line": "016",
           "origin": "Assentamento",
           "destination": "Aracruz",
           "time": "07:00",
@@ -6302,7 +6325,7 @@
           "school_only": false,
           "note": null,
           "raw_section": "ASSENTAMENTO X JACUPEMBA X ARACRUZ - SÁBADO",
-          "raw_line": "017 07:00 Assentamento X Aracruz Saída da Lagoa do Aguiar + Jacupemba + Guaraná",
+          "raw_line": "016 07:00 Assentamento X Aracruz Saída da Lagoa do Aguiar + Jacupemba + Guaraná",
           "sector_label": "Setor Aracruz",
           "id": "ar-00318"
         },
@@ -6449,16 +6472,13 @@
           "destination": "Jacupemba",
           "time": "07:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Guaraná",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
           "raw_line": "016 07:00 Aracruz X Jacupemba Guaraná",
           "sector_label": "Setor Aracruz",
           "id": "ar-00327"
@@ -6470,16 +6490,13 @@
           "destination": "Jacupemba",
           "time": "09:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Guaraná",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
           "raw_line": "016 09:00 Aracruz X Jacupemba Guaraná",
           "sector_label": "Setor Aracruz",
           "id": "ar-00328"
@@ -6491,16 +6508,13 @@
           "destination": "Jacupemba",
           "time": "12:10",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Guaraná",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
           "raw_line": "016 12:10 Aracruz X Jacupemba Guaraná",
           "sector_label": "Setor Aracruz",
           "id": "ar-00329"
@@ -6512,16 +6526,13 @@
           "destination": "Jacupemba",
           "time": "19:15",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Guaraná",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
           "raw_line": "016 19:15 Aracruz X Jacupemba Guaraná",
           "sector_label": "Setor Aracruz",
           "id": "ar-00330"
@@ -7672,13 +7683,12 @@
           "destination": "João Neiva",
           "time": "06:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "06:30 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00386"
@@ -7690,13 +7700,12 @@
           "destination": "João Neiva",
           "time": "07:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "07:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00387"
@@ -7708,13 +7717,12 @@
           "destination": "João Neiva",
           "time": "08:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "08:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00388"
@@ -7726,13 +7734,12 @@
           "destination": "João Neiva",
           "time": "08:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "08:30 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00389"
@@ -7744,13 +7751,12 @@
           "destination": "João Neiva",
           "time": "10:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "10:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00390"
@@ -7762,13 +7768,12 @@
           "destination": "João Neiva",
           "time": "11:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "11:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00391"
@@ -7780,13 +7785,12 @@
           "destination": "João Neiva",
           "time": "12:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "12:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00392"
@@ -7798,13 +7802,12 @@
           "destination": "João Neiva",
           "time": "13:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "13:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00393"
@@ -7816,13 +7819,12 @@
           "destination": "João Neiva",
           "time": "14:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Sem Ar Condicionado Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "14:30 Aracruz X João Neiva SEM AR CONDICIONADO Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00394"
@@ -7834,13 +7836,12 @@
           "destination": "João Neiva",
           "time": "16:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "16:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00395"
@@ -7852,13 +7853,12 @@
           "destination": "João Neiva",
           "time": "17:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "17:30 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00396"
@@ -7870,13 +7870,12 @@
           "destination": "João Neiva",
           "time": "19:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+          "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
           "raw_line": "19:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00397"
@@ -8109,16 +8108,13 @@
           "destination": "João Neiva",
           "time": "07:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
           "raw_line": "07:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00411"
@@ -8130,16 +8126,13 @@
           "destination": "João Neiva",
           "time": "09:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
           "raw_line": "09:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00412"
@@ -8151,16 +8144,13 @@
           "destination": "João Neiva",
           "time": "11:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
           "raw_line": "11:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00413"
@@ -8172,16 +8162,13 @@
           "destination": "João Neiva",
           "time": "13:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
           "raw_line": "13:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00414"
@@ -8193,16 +8180,13 @@
           "destination": "Aracruz",
           "time": "15:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Sem Ar Condicionado Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
           "raw_line": "15:00 João Neiva X Aracruz SEM AR CONDICIONADO Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00415"
@@ -8214,16 +8198,13 @@
           "destination": "João Neiva",
           "time": "17:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
           "raw_line": "17:00 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00416"
@@ -8235,16 +8216,13 @@
           "destination": "João Neiva",
           "time": "19:30",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Ibiraçu",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
           "raw_line": "19:30 Aracruz X João Neiva Ibiraçu",
           "sector_label": "Setor Aracruz",
           "id": "ar-00417"
@@ -10033,13 +10011,12 @@
           "destination": "Limão",
           "time": "17:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Centro +shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+          "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
           "raw_line": "029 17:30 Nova Conquista X Limão Centro +Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00507"
@@ -10051,13 +10028,12 @@
           "destination": "Nova Conquista",
           "time": "18:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Centro +shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+          "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
           "raw_line": "029 18:00 Limão X Nova Conquista Centro +Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00508"
@@ -10069,13 +10045,12 @@
           "destination": "Itaputera",
           "time": "18:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Jardins",
           "school_only": false,
           "note": null,
-          "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+          "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
           "raw_line": "029 18:30 Nova Conquista X Itaputera Jardins",
           "sector_label": "Setor Aracruz",
           "id": "ar-00509"
@@ -10087,13 +10062,12 @@
           "destination": "Nova Conquista",
           "time": "19:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Professor Lobo",
           "school_only": false,
           "note": null,
-          "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+          "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
           "raw_line": "029 19:00 Itaputera X Nova Conquista Professor Lobo",
           "sector_label": "Setor Aracruz",
           "id": "ar-00510"
@@ -11344,12 +11318,16 @@
           "destination": "São Marcos",
           "time": "11:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 11:40 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00570"
@@ -11361,12 +11339,16 @@
           "destination": "São Marcos",
           "time": "12:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 12:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00571"
@@ -11378,12 +11360,16 @@
           "destination": "Vista Linda",
           "time": "12:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping + Residencial Felicidade",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 12:20 Cohab IV X Vista Linda Shopping + Residencial Felicidade",
           "sector_label": "Setor Aracruz",
           "id": "ar-00572"
@@ -11395,12 +11381,16 @@
           "destination": "São Marcos",
           "time": "12:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 12:40 Cohab IV X São Marcos Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00573"
@@ -11412,12 +11402,16 @@
           "destination": "São Marcos",
           "time": "13:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 13:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00574"
@@ -11429,12 +11423,16 @@
           "destination": "São Marcos",
           "time": "13:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 13:20 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00575"
@@ -11446,12 +11444,16 @@
           "destination": "São Marcos",
           "time": "13:50",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Monsenhor",
           "school_only": true,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 13:50* Cohab IV X São Marcos Monsenhor",
           "sector_label": "Setor Aracruz",
           "id": "ar-00576"
@@ -11463,12 +11465,16 @@
           "destination": "São Marcos",
           "time": "14:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 14:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00577"
@@ -11480,12 +11486,16 @@
           "destination": "Vista Linda",
           "time": "14:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping + via Residencial Felicidade 2",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 14:20 Cohab IV X Vista Linda Shopping + Via Residencial Felicidade 2",
           "sector_label": "Setor Aracruz",
           "id": "ar-00578"
@@ -11497,12 +11507,16 @@
           "destination": "São Marcos",
           "time": "14:40",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 14:40 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00579"
@@ -11514,12 +11528,16 @@
           "destination": "São Marcos",
           "time": "15:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 15:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00580"
@@ -11531,12 +11549,16 @@
           "destination": "São Marcos",
           "time": "15:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 15:20 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00581"
@@ -11548,12 +11570,16 @@
           "destination": "São Marcos",
           "time": "16:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 16:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00582"
@@ -11565,12 +11591,16 @@
           "destination": "São Marcos",
           "time": "16:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 16:20 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00583"
@@ -11582,12 +11612,16 @@
           "destination": "São Marcos",
           "time": "16:50",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 16:50 Cohab IV X São Marcos Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00584"
@@ -11599,12 +11633,16 @@
           "destination": "São Marcos",
           "time": "17:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 17:20 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00585"
@@ -11616,12 +11654,16 @@
           "destination": "Cupido",
           "time": "17:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 17:30 Pólo Industrial X Cupido Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00586"
@@ -11633,12 +11675,16 @@
           "destination": "Cupido",
           "time": "18:10",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping + via Residencial Felicidade 2",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 18:10 Cohab IV X Cupido Shopping + Via Residencial Felicidade 2",
           "sector_label": "Setor Aracruz",
           "id": "ar-00587"
@@ -11650,12 +11696,16 @@
           "destination": "São Marcos",
           "time": "18:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 18:30 Cohab IV X São Marcos Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00588"
@@ -11667,12 +11717,16 @@
           "destination": "São Marcos",
           "time": "19:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping + Monsenhor",
           "school_only": true,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 19:30* Cohab IV X São Marcos Shopping + Monsenhor",
           "sector_label": "Setor Aracruz",
           "id": "ar-00589"
@@ -11684,12 +11738,16 @@
           "destination": "Vista Linda",
           "time": "21:20",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 21:20 Cohab IV X Vista Linda Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00590"
@@ -11701,12 +11759,16 @@
           "destination": "São Marcos",
           "time": "22:00",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 22:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00591"
@@ -11718,12 +11780,16 @@
           "destination": "São Marcos",
           "time": "22:30",
           "days": [
-            "sat"
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+          "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
           "raw_line": "210 22:30 Cohab IX X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00592"
@@ -12194,13 +12260,12 @@
           "destination": "São Marcos",
           "time": "05:30",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
           "raw_line": "210 05:30 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00620"
@@ -12212,13 +12277,12 @@
           "destination": "São Marcos",
           "time": "06:00",
           "days": [
-            "sun",
-            "holiday"
+            "sat"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
           "raw_line": "210 06:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00621"
@@ -12230,16 +12294,13 @@
           "destination": "São Marcos",
           "time": "06:30",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 06:30 Cohab IV X São Marcos Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00622"
@@ -12251,16 +12312,13 @@
           "destination": "São Marcos",
           "time": "07:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 07:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00623"
@@ -12272,16 +12330,13 @@
           "destination": "Cupido",
           "time": "07:20",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 07:20 Cohab IV X Cupido Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00624"
@@ -12293,16 +12348,13 @@
           "destination": "São Marcos",
           "time": "07:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 07:40 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00625"
@@ -12314,16 +12366,13 @@
           "destination": "São Marcos",
           "time": "08:20",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 08:20 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00626"
@@ -12335,16 +12384,13 @@
           "destination": "São Marcos",
           "time": "08:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 08:40 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00627"
@@ -12356,16 +12402,13 @@
           "destination": "São Marcos",
           "time": "09:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 09:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00628"
@@ -12377,16 +12420,13 @@
           "destination": "São Marcos",
           "time": "09:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 09:40 Cohab IV X São Marcos Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00629"
@@ -12398,16 +12438,13 @@
           "destination": "São Marcos",
           "time": "10:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 10:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00630"
@@ -12419,16 +12456,13 @@
           "destination": "São Marcos",
           "time": "10:20",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 10:20 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00631"
@@ -12440,16 +12474,13 @@
           "destination": "São Marcos",
           "time": "11:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 11:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00632"
@@ -12461,16 +12492,13 @@
           "destination": "São Marcos",
           "time": "11:20",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 11:20 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00633"
@@ -12482,16 +12510,13 @@
           "destination": "Cupido",
           "time": "11:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 11:40 Cohab IV X Cupido Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00634"
@@ -12503,16 +12528,13 @@
           "destination": "São Marcos",
           "time": "12:20",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 12:20 Cohab IV X São Marcos Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00635"
@@ -12524,16 +12546,13 @@
           "destination": "São Marcos",
           "time": "12:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 12:40 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00636"
@@ -12545,16 +12564,13 @@
           "destination": "São Marcos",
           "time": "13:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 13:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00637"
@@ -12566,16 +12582,13 @@
           "destination": "São Marcos",
           "time": "14:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 14:00 Cohab IV X São Marcos Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00638"
@@ -12587,16 +12600,13 @@
           "destination": "São Marcos",
           "time": "15:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 15:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00639"
@@ -12608,16 +12618,13 @@
           "destination": "São Marcos",
           "time": "17:00",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 17:00 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00640"
@@ -12629,16 +12636,13 @@
           "destination": "Vista Linda",
           "time": "18:40",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Hospital",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 18:40 Cohab IV X Vista Linda Hospital",
           "sector_label": "Setor Aracruz",
           "id": "ar-00641"
@@ -12650,16 +12654,13 @@
           "destination": "São Marcos",
           "time": "20:30",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 20:30 Cohab IV X São Marcos Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00642"
@@ -12671,16 +12672,13 @@
           "destination": "Vista Linda",
           "time": "21:30",
           "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
+            "sun",
+            "holiday"
           ],
           "via": "Shopping",
           "school_only": false,
           "note": null,
-          "raw_section": null,
+          "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
           "raw_line": "210 21:30 Cohab IV X Vista Linda Shopping",
           "sector_label": "Setor Aracruz",
           "id": "ar-00643"
@@ -13176,7 +13174,7 @@
         },
         {
           "sector": "aracruz",
-          "line": "021",
+          "line": "210",
           "origin": "Cohab IV",
           "destination": "Limão",
           "time": "13:10",
@@ -13191,7 +13189,7 @@
           "school_only": false,
           "note": null,
           "raw_section": null,
-          "raw_line": "021 13:10 Cohab IV X Limão Via Bairro de Fátima + Potelinha",
+          "raw_line": "210 13:10 Cohab IV X Limão Via Bairro de Fátima + Potelinha",
           "sector_label": "Setor Aracruz",
           "id": "ar-00669"
         },
@@ -13409,9 +13407,9 @@
     },
     "sao_mateus": {
       "label": "Setor São Mateus",
-      "source_url": "https://www.cordialturismo.com.br/portal/downloads/temp/sm/horario_sao_mateus_27_11_2025.pdf",
+      "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6360",
       "trip_count": 16,
-      "text_hash": "b72b8ff4cac9",
+      "text_hash": "da9570a2a771",
       "trips": [
         {
           "sector": "sao_mateus",
@@ -13728,9 +13726,9 @@
     },
     "domingos_martins": {
       "label": "Setor Domingos Martins",
-      "source_url": "https://www.cordialturismo.com.br/portal/downloads/temp/dm/horarios_dm_28_10_2026.pdf",
+      "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6359",
       "trip_count": 43,
-      "text_hash": "bcbbc9eada52",
+      "text_hash": "bb4895391bdd",
       "trips": [
         {
           "sector": "domingos_martins",
@@ -14010,11 +14008,11 @@
             "thu",
             "fri"
           ],
-          "via": null,
+          "via": "Marechal/santa Maria",
           "school_only": false,
           "note": null,
           "raw_section": null,
-          "raw_line": "11:00 Domingos Martins X Araguaia",
+          "raw_line": "11:00 Domingos Martins X Araguaia Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
           "id": "do-00709"
         },
@@ -14073,11 +14071,11 @@
             "thu",
             "fri"
           ],
-          "via": null,
+          "via": "Marechal/santa Maria",
           "school_only": false,
           "note": null,
           "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-          "raw_line": "05:40 Araguaia X Domingos Martins",
+          "raw_line": "05:40 Araguaia X Domingos Martins Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
           "id": "do-00712"
         },
@@ -14684,7 +14682,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "004",
+      "line": "001",
       "origin": "Aracruz",
       "destination": "Mar Azul",
       "time": "05:40",
@@ -14699,7 +14697,7 @@
       "school_only": false,
       "note": null,
       "raw_section": "ARACRUZ X PRAIA FORMOSA VIA IRAJÁ - SEGUNDA A SEXTA",
-      "raw_line": "004 05:40 Aracruz X Mar Azul Coqueiral",
+      "raw_line": "001 05:40 Aracruz X Mar Azul Coqueiral",
       "sector_label": "Setor Aracruz",
       "id": "ar-00001"
     },
@@ -14747,7 +14745,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "004",
+      "line": "001",
       "origin": "Aracruz",
       "destination": "Sauê",
       "time": "10:20",
@@ -14762,7 +14760,7 @@
       "school_only": false,
       "note": null,
       "raw_section": "ARACRUZ X PRAIA FORMOSA VIA IRAJÁ - SEGUNDA A SEXTA",
-      "raw_line": "004 10:20 Aracruz X Sauê -",
+      "raw_line": "001 10:20 Aracruz X Sauê -",
       "sector_label": "Setor Aracruz",
       "id": "ar-00004"
     },
@@ -15062,7 +15060,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "004",
+      "line": "001",
       "origin": "Mar Azul",
       "destination": "Aracruz",
       "time": "06:30",
@@ -15077,7 +15075,7 @@
       "school_only": false,
       "note": null,
       "raw_section": "PRAIA FORMOSA X ARACRUZ VIA IRAJÁ - SEGUNDA A SEXTA",
-      "raw_line": "004 06:30 Mar Azul X Aracruz Sauê + Coqueiral + Shopping",
+      "raw_line": "001 06:30 Mar Azul X Aracruz Sauê + Coqueiral + Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00019"
     },
@@ -15167,7 +15165,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "004",
+      "line": "001",
       "origin": "Sauê",
       "destination": "Aracruz",
       "time": "12:00",
@@ -15182,7 +15180,7 @@
       "school_only": true,
       "note": null,
       "raw_section": "PRAIA FORMOSA X ARACRUZ VIA IRAJÁ - SEGUNDA A SEXTA",
-      "raw_line": "004 12:00* Sauê X Aracruz Coqueiral Primo Bitti + Shopping",
+      "raw_line": "001 12:00* Sauê X Aracruz Coqueiral Primo Bitti + Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00024"
     },
@@ -16219,11 +16217,11 @@
         "thu",
         "fri"
       ],
-      "via": "(direto Fora de Barra do Sahy) + (direto, Fora da",
+      "via": "(direto Fora de Barra do Sahy) + (direto, Fora da Fábrica)",
       "school_only": false,
       "note": null,
-      "raw_section": null,
-      "raw_line": "002 05:20 Santa Cruz X Aracruz Coqueiral + (Direto Fora de Barra do Sahy) + (Direto, Fora da",
+      "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SEGUNDA A SEXTA",
+      "raw_line": "002 05:20 Santa Cruz X Aracruz Coqueiral + (Direto Fora de Barra do Sahy) + (Direto, Fora da Fábrica)",
       "sector_label": "Setor Aracruz",
       "id": "ar-00077"
     },
@@ -16732,16 +16730,12 @@
       "destination": "Aracruz",
       "time": "06:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra do Sahy + Fábrica",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
       "raw_line": "002 06:10 Praia dos Padres X Aracruz Barra do Sahy + Fábrica",
       "sector_label": "Setor Aracruz",
       "id": "ar-00103"
@@ -16753,16 +16747,12 @@
       "destination": "Aracruz",
       "time": "07:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra do Sahy + Fábrica",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
       "raw_line": "002 07:40 Barra do Sahy X Aracruz Barra do Sahy + Fábrica",
       "sector_label": "Setor Aracruz",
       "id": "ar-00104"
@@ -16774,16 +16764,12 @@
       "destination": "Aracruz",
       "time": "10:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra do Sahy + Fábrica",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
       "raw_line": "002 10:40 Barra do Sahy X Aracruz Barra do Sahy + Fábrica",
       "sector_label": "Setor Aracruz",
       "id": "ar-00105"
@@ -16795,16 +16781,12 @@
       "destination": "Aracruz",
       "time": "13:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra do Sahy + Fábrica",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
       "raw_line": "002 13:10 Coqueiral X Aracruz Barra do Sahy + Fábrica",
       "sector_label": "Setor Aracruz",
       "id": "ar-00106"
@@ -16816,16 +16798,12 @@
       "destination": "Aracruz",
       "time": "15:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra do Sahy + Fábrica",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COQUEIRAL X ARACRUZ VIA FÁBRICA - SÁBADO",
       "raw_line": "002 15:10 Coqueiral X Aracruz Barra do Sahy + Fábrica",
       "sector_label": "Setor Aracruz",
       "id": "ar-00107"
@@ -17730,11 +17708,11 @@
         "thu",
         "fri"
       ],
-      "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal",
+      "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal da Fábrica)",
       "school_only": false,
       "note": null,
       "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
-      "raw_line": "003 18:10 Aracruz X Vila do Riacho Direto Não passa na Barra (Portaria leste e Portaria Principal",
+      "raw_line": "003 18:10 Aracruz X Vila do Riacho Direto Não passa na Barra (Portaria leste e Portaria Principal da Fábrica)",
       "sector_label": "Setor Aracruz",
       "id": "ar-00151"
     },
@@ -17745,12 +17723,16 @@
       "destination": "Vila do Riacho",
       "time": "18:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
       "raw_line": "003 18:40 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00152"
@@ -17762,12 +17744,16 @@
       "destination": "Vila do Riacho",
       "time": "19:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
       "raw_line": "003 19:40 Aracruz X Vila do Riacho São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00153"
@@ -17779,12 +17765,16 @@
       "destination": "Vila do Riacho",
       "time": "21:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
       "raw_line": "003 21:40 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00154"
@@ -17796,12 +17786,16 @@
       "destination": "Vila do Riacho",
       "time": "22:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Premier + Ifes + Barra",
       "school_only": true,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
       "raw_line": "003 22:30* Aracruz X Vila do Riacho Premier + IFES + Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00155"
@@ -17813,12 +17807,16 @@
       "destination": "Vila do Riacho",
       "time": "22:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SEGUNDA A SEXTA",
       "raw_line": "003 22:40 Aracruz X Vila do Riacho São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00156"
@@ -17878,11 +17876,11 @@
         "thu",
         "fri"
       ],
-      "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal",
+      "via": "Direto Não Passa Na Barra (portaria Leste e Portaria Principal da Fábrica)",
       "school_only": false,
       "note": null,
       "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
-      "raw_line": "003 05:20 Comboios Vila do Riacho X Aracruz Direto Não passa na Barra (Portaria leste e Portaria Principal",
+      "raw_line": "003 05:20 Comboios Vila do Riacho X Aracruz Direto Não passa na Barra (Portaria leste e Portaria Principal da Fábrica)",
       "sector_label": "Setor Aracruz",
       "id": "ar-00159"
     },
@@ -17893,12 +17891,16 @@
       "destination": "Aracruz",
       "time": "06:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 06:00 Barra do Riacho X Aracruz São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00160"
@@ -17910,12 +17912,16 @@
       "destination": "Aracruz",
       "time": "06:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": true,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 06:00* Barra do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00161"
@@ -17927,12 +17933,16 @@
       "destination": "Aracruz",
       "time": "06:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 06:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00162"
@@ -17944,12 +17954,16 @@
       "destination": "Aracruz",
       "time": "07:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 07:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00163"
@@ -17961,12 +17975,16 @@
       "destination": "Aracruz",
       "time": "07:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 07:20 Barra do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00164"
@@ -17978,12 +17996,16 @@
       "destination": "Aracruz",
       "time": "07:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 07:30 Vila do Riacho X Aracruz São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00165"
@@ -17995,12 +18017,16 @@
       "destination": "Aracruz",
       "time": "08:10",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 08:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00166"
@@ -18012,12 +18038,16 @@
       "destination": "Aracruz",
       "time": "09:10",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 09:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00167"
@@ -18029,12 +18059,16 @@
       "destination": "Aracruz",
       "time": "10:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 10:30 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00168"
@@ -18046,12 +18080,16 @@
       "destination": "Aracruz",
       "time": "10:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 10:40 Barra do Riacho X Aracruz São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00169"
@@ -18063,12 +18101,16 @@
       "destination": "Aracruz",
       "time": "11:10",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 11:10 Vila do Riacho X Aracruz São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00170"
@@ -18080,12 +18122,16 @@
       "destination": "Aracruz",
       "time": "12:10",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 12:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00171"
@@ -18097,12 +18143,16 @@
       "destination": "Aracruz",
       "time": "13:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": true,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 13:00* Barra do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00172"
@@ -18114,12 +18164,16 @@
       "destination": "Aracruz",
       "time": "13:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": true,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 13:00* Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00173"
@@ -18131,12 +18185,16 @@
       "destination": "Aracruz",
       "time": "13:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 13:30 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00174"
@@ -18148,12 +18206,16 @@
       "destination": "Aracruz",
       "time": "14:35",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 14:35 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00175"
@@ -18165,12 +18227,16 @@
       "destination": "Aracruz",
       "time": "15:10",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 15:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00176"
@@ -18182,12 +18248,16 @@
       "destination": "Aracruz",
       "time": "16:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 16:00 Vila do Riacho X Aracruz São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00177"
@@ -18199,12 +18269,16 @@
       "destination": "Aracruz",
       "time": "16:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 16:30 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00178"
@@ -18216,12 +18290,16 @@
       "destination": "Aracruz",
       "time": "17:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 17:30 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00179"
@@ -18233,12 +18311,16 @@
       "destination": "Aracruz",
       "time": "17:45",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "São Pedro",
       "school_only": true,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 17:45* Barra do Riacho X Aracruz São Pedro",
       "sector_label": "Setor Aracruz",
       "id": "ar-00180"
@@ -18250,12 +18332,16 @@
       "destination": "Aracruz",
       "time": "18:10",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 18:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00181"
@@ -18267,13 +18353,16 @@
       "destination": "Aracruz",
       "time": "18:40",
       "days": [
-        "sun",
-        "holiday"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 18:40 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00182"
@@ -18285,13 +18374,16 @@
       "destination": "Aracruz",
       "time": "19:50",
       "days": [
-        "sun",
-        "holiday"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 19:50 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00183"
@@ -18303,13 +18395,16 @@
       "destination": "Aracruz",
       "time": "20:30",
       "days": [
-        "sun",
-        "holiday"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 20:30 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00184"
@@ -18321,13 +18416,16 @@
       "destination": "Aracruz",
       "time": "21:30",
       "days": [
-        "sun",
-        "holiday"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Ifes, Ciclos, Rodoviária",
       "school_only": true,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 21:30* Vila do Riacho X Aracruz IFES, CICLOS, Rodoviária",
       "sector_label": "Setor Aracruz",
       "id": "ar-00185"
@@ -18339,13 +18437,16 @@
       "destination": "Aracruz",
       "time": "22:40",
       "days": [
-        "sun",
-        "holiday"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SEGUNDA A SEXTA",
       "raw_line": "003 22:40 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00186"
@@ -18357,13 +18458,12 @@
       "destination": "Vila do Riacho",
       "time": "06:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 06:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00187"
@@ -18375,13 +18475,12 @@
       "destination": "Vila do Riacho",
       "time": "07:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 07:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00188"
@@ -18393,13 +18492,12 @@
       "destination": "Vila do Riacho",
       "time": "08:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 08:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00189"
@@ -18411,13 +18509,12 @@
       "destination": "Vila do Riacho",
       "time": "09:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 09:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00190"
@@ -18429,13 +18526,12 @@
       "destination": "Vila do Riacho",
       "time": "11:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 11:30 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00191"
@@ -18447,13 +18543,12 @@
       "destination": "Vila do Riacho",
       "time": "12:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 12:30 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00192"
@@ -18465,13 +18560,12 @@
       "destination": "Vila do Riacho",
       "time": "14:10",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 14:10 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00193"
@@ -18483,13 +18577,12 @@
       "destination": "Vila do Riacho",
       "time": "16:10",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 16:10 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00194"
@@ -18501,13 +18594,12 @@
       "destination": "Vila do Riacho",
       "time": "18:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 18:30 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00195"
@@ -18519,13 +18611,12 @@
       "destination": "Vila do Riacho",
       "time": "21:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 21:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00196"
@@ -18537,13 +18628,12 @@
       "destination": "Vila do Riacho",
       "time": "22:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - SÁBADO",
       "raw_line": "003 22:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00197"
@@ -18555,16 +18645,12 @@
       "destination": "Aracruz",
       "time": "05:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 05:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00198"
@@ -18576,16 +18662,12 @@
       "destination": "Aracruz",
       "time": "05:45",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 05:45 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00199"
@@ -18597,16 +18679,12 @@
       "destination": "Aracruz",
       "time": "07:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 07:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00200"
@@ -18618,16 +18696,12 @@
       "destination": "Aracruz",
       "time": "08:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 08:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00201"
@@ -18639,16 +18713,12 @@
       "destination": "Aracruz",
       "time": "09:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 09:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00202"
@@ -18660,16 +18730,12 @@
       "destination": "Aracruz",
       "time": "11:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 11:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00203"
@@ -18681,16 +18747,12 @@
       "destination": "Aracruz",
       "time": "13:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 13:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00204"
@@ -18702,16 +18764,12 @@
       "destination": "Aracruz",
       "time": "15:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 15:10 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00205"
@@ -18723,16 +18781,12 @@
       "destination": "Aracruz",
       "time": "17:20",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 17:20 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00206"
@@ -18744,16 +18798,12 @@
       "destination": "Aracruz",
       "time": "20:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 20:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00207"
@@ -18765,16 +18815,12 @@
       "destination": "Aracruz",
       "time": "21:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sat"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - SÁBADO",
       "raw_line": "003 21:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00208"
@@ -18786,16 +18832,13 @@
       "destination": "Vila do Riacho",
       "time": "07:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
       "raw_line": "003 07:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00209"
@@ -18807,16 +18850,13 @@
       "destination": "Vila do Riacho",
       "time": "09:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
       "raw_line": "003 09:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00210"
@@ -18828,16 +18868,13 @@
       "destination": "Vila do Riacho",
       "time": "12:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
       "raw_line": "003 12:10 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00211"
@@ -18849,16 +18886,13 @@
       "destination": "Vila do Riacho",
       "time": "19:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X BARRA DO RIACHO X VILA DO RIACHO - DOMINGO E FERIADO",
       "raw_line": "003 19:00 Aracruz X Vila do Riacho Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00212"
@@ -18870,16 +18904,13 @@
       "destination": "Aracruz",
       "time": "05:50",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
       "raw_line": "003 05:50 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00213"
@@ -18891,16 +18922,13 @@
       "destination": "Aracruz",
       "time": "08:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
       "raw_line": "003 08:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00214"
@@ -18912,16 +18940,13 @@
       "destination": "Aracruz",
       "time": "11:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
       "raw_line": "003 11:00 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00215"
@@ -18933,16 +18958,13 @@
       "destination": "Aracruz",
       "time": "17:30",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Barra",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "VILA DO RIACHO X BARRA DO RIACHO X ARACRUZ - DOMINGO E FERIADO",
       "raw_line": "003 17:30 Vila do Riacho X Aracruz Barra",
       "sector_label": "Setor Aracruz",
       "id": "ar-00216"
@@ -19051,7 +19073,7 @@
     },
     {
       "sector": "aracruz",
-      "line": null,
+      "line": "006",
       "origin": "Pau Brasil",
       "destination": "Aracruz",
       "time": "07:00",
@@ -19066,7 +19088,7 @@
       "school_only": false,
       "note": null,
       "raw_section": null,
-      "raw_line": "07:00 Pau Brasil X Aracruz -",
+      "raw_line": "006 07:00 Pau Brasil X Aracruz -",
       "sector_label": "Setor Aracruz",
       "id": "ar-00223"
     },
@@ -20108,7 +20130,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "017",
+      "line": "016",
       "origin": "Aracruz",
       "destination": "Assentamento",
       "time": "15:30",
@@ -20123,7 +20145,7 @@
       "school_only": false,
       "note": null,
       "raw_section": "ARACRUZ X JACUPEMBA X ASSENTAMENTO - SEGUNDA A SEXTA",
-      "raw_line": "017 15:30 Aracruz X Assentamento Guaraná e Jacupemba",
+      "raw_line": "016 15:30 Aracruz X Assentamento Guaraná e Jacupemba",
       "sector_label": "Setor Aracruz",
       "id": "ar-00276"
     },
@@ -20297,7 +20319,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "017",
+      "line": "016",
       "origin": "Assentamento",
       "destination": "Aracruz",
       "time": "05:20",
@@ -20312,7 +20334,7 @@
       "school_only": false,
       "note": null,
       "raw_section": "ASSENTAMENTO X JACUPEMBA X ARACRUZ - SEGUNDA A SEXTA",
-      "raw_line": "017 05:20 Assentamento X Aracruz Portal+Guaraná+Recanto Feliz",
+      "raw_line": "016 05:20 Assentamento X Aracruz Portal+Guaraná+Recanto Feliz",
       "sector_label": "Setor Aracruz",
       "id": "ar-00285"
     },
@@ -20789,7 +20811,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "017",
+      "line": "016",
       "origin": "Aracruz",
       "destination": "Assentamento",
       "time": "12:00",
@@ -20800,7 +20822,7 @@
       "school_only": false,
       "note": null,
       "raw_section": "ARACRUZ X JACUPEMBA X ASSENTAMENTO - SÁBADO",
-      "raw_line": "017 12:00 Aracruz X Assentamento Guaraná",
+      "raw_line": "016 12:00 Aracruz X Assentamento Guaraná",
       "sector_label": "Setor Aracruz",
       "id": "ar-00309"
     },
@@ -20896,13 +20918,12 @@
       "destination": "Jacupemba",
       "time": "22:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Guaraná",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JACUPEMBA X ASSENTAMENTO - SÁBADO",
       "raw_line": "016 22:00 Aracrux X Jacupemba Guaraná",
       "sector_label": "Setor Aracruz",
       "id": "ar-00315"
@@ -20943,7 +20964,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "017",
+      "line": "016",
       "origin": "Assentamento",
       "destination": "Aracruz",
       "time": "07:00",
@@ -20954,7 +20975,7 @@
       "school_only": false,
       "note": null,
       "raw_section": "ASSENTAMENTO X JACUPEMBA X ARACRUZ - SÁBADO",
-      "raw_line": "017 07:00 Assentamento X Aracruz Saída da Lagoa do Aguiar + Jacupemba + Guaraná",
+      "raw_line": "016 07:00 Assentamento X Aracruz Saída da Lagoa do Aguiar + Jacupemba + Guaraná",
       "sector_label": "Setor Aracruz",
       "id": "ar-00318"
     },
@@ -21101,16 +21122,13 @@
       "destination": "Jacupemba",
       "time": "07:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Guaraná",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
       "raw_line": "016 07:00 Aracruz X Jacupemba Guaraná",
       "sector_label": "Setor Aracruz",
       "id": "ar-00327"
@@ -21122,16 +21140,13 @@
       "destination": "Jacupemba",
       "time": "09:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Guaraná",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
       "raw_line": "016 09:00 Aracruz X Jacupemba Guaraná",
       "sector_label": "Setor Aracruz",
       "id": "ar-00328"
@@ -21143,16 +21158,13 @@
       "destination": "Jacupemba",
       "time": "12:10",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Guaraná",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
       "raw_line": "016 12:10 Aracruz X Jacupemba Guaraná",
       "sector_label": "Setor Aracruz",
       "id": "ar-00329"
@@ -21164,16 +21176,13 @@
       "destination": "Jacupemba",
       "time": "19:15",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Guaraná",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JACUPEMBA - DOMINGO E FERIADO",
       "raw_line": "016 19:15 Aracruz X Jacupemba Guaraná",
       "sector_label": "Setor Aracruz",
       "id": "ar-00330"
@@ -22324,13 +22333,12 @@
       "destination": "João Neiva",
       "time": "06:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "06:30 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00386"
@@ -22342,13 +22350,12 @@
       "destination": "João Neiva",
       "time": "07:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "07:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00387"
@@ -22360,13 +22367,12 @@
       "destination": "João Neiva",
       "time": "08:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "08:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00388"
@@ -22378,13 +22384,12 @@
       "destination": "João Neiva",
       "time": "08:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "08:30 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00389"
@@ -22396,13 +22401,12 @@
       "destination": "João Neiva",
       "time": "10:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "10:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00390"
@@ -22414,13 +22418,12 @@
       "destination": "João Neiva",
       "time": "11:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "11:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00391"
@@ -22432,13 +22435,12 @@
       "destination": "João Neiva",
       "time": "12:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "12:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00392"
@@ -22450,13 +22452,12 @@
       "destination": "João Neiva",
       "time": "13:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "13:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00393"
@@ -22468,13 +22469,12 @@
       "destination": "João Neiva",
       "time": "14:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Sem Ar Condicionado Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "14:30 Aracruz X João Neiva SEM AR CONDICIONADO Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00394"
@@ -22486,13 +22486,12 @@
       "destination": "João Neiva",
       "time": "16:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "16:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00395"
@@ -22504,13 +22503,12 @@
       "destination": "João Neiva",
       "time": "17:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "17:30 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00396"
@@ -22522,13 +22520,12 @@
       "destination": "João Neiva",
       "time": "19:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
+      "raw_section": "ARACRUZ X JOÃO NEIVA - SÁBADO",
       "raw_line": "19:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00397"
@@ -22761,16 +22758,13 @@
       "destination": "João Neiva",
       "time": "07:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
       "raw_line": "07:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00411"
@@ -22782,16 +22776,13 @@
       "destination": "João Neiva",
       "time": "09:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
       "raw_line": "09:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00412"
@@ -22803,16 +22794,13 @@
       "destination": "João Neiva",
       "time": "11:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
       "raw_line": "11:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00413"
@@ -22824,16 +22812,13 @@
       "destination": "João Neiva",
       "time": "13:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
       "raw_line": "13:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00414"
@@ -22845,16 +22830,13 @@
       "destination": "Aracruz",
       "time": "15:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Sem Ar Condicionado Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
       "raw_line": "15:00 João Neiva X Aracruz SEM AR CONDICIONADO Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00415"
@@ -22866,16 +22848,13 @@
       "destination": "João Neiva",
       "time": "17:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
       "raw_line": "17:00 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00416"
@@ -22887,16 +22866,13 @@
       "destination": "João Neiva",
       "time": "19:30",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Ibiraçu",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "ARACRUZ X JOÃO NEIVA - DOMINGO E FERIADO",
       "raw_line": "19:30 Aracruz X João Neiva Ibiraçu",
       "sector_label": "Setor Aracruz",
       "id": "ar-00417"
@@ -24685,13 +24661,12 @@
       "destination": "Limão",
       "time": "17:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Centro +shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+      "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
       "raw_line": "029 17:30 Nova Conquista X Limão Centro +Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00507"
@@ -24703,13 +24678,12 @@
       "destination": "Nova Conquista",
       "time": "18:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Centro +shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+      "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
       "raw_line": "029 18:00 Limão X Nova Conquista Centro +Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00508"
@@ -24721,13 +24695,12 @@
       "destination": "Itaputera",
       "time": "18:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Jardins",
       "school_only": false,
       "note": null,
-      "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+      "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
       "raw_line": "029 18:30 Nova Conquista X Itaputera Jardins",
       "sector_label": "Setor Aracruz",
       "id": "ar-00509"
@@ -24739,13 +24712,12 @@
       "destination": "Nova Conquista",
       "time": "19:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Professor Lobo",
       "school_only": false,
       "note": null,
-      "raw_section": "NOVA CONQUISTA X ITAPUTERA X LIMÃO X POR DO SOL - DOMINGO E FERIADO",
+      "raw_section": "NOVA CONQUISTA X ITAPUTERA VIA JARDINS / HOSPITAL - SÁBADO",
       "raw_line": "029 19:00 Itaputera X Nova Conquista Professor Lobo",
       "sector_label": "Setor Aracruz",
       "id": "ar-00510"
@@ -25996,12 +25968,16 @@
       "destination": "São Marcos",
       "time": "11:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 11:40 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00570"
@@ -26013,12 +25989,16 @@
       "destination": "São Marcos",
       "time": "12:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 12:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00571"
@@ -26030,12 +26010,16 @@
       "destination": "Vista Linda",
       "time": "12:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping + Residencial Felicidade",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 12:20 Cohab IV X Vista Linda Shopping + Residencial Felicidade",
       "sector_label": "Setor Aracruz",
       "id": "ar-00572"
@@ -26047,12 +26031,16 @@
       "destination": "São Marcos",
       "time": "12:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 12:40 Cohab IV X São Marcos Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00573"
@@ -26064,12 +26052,16 @@
       "destination": "São Marcos",
       "time": "13:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 13:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00574"
@@ -26081,12 +26073,16 @@
       "destination": "São Marcos",
       "time": "13:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 13:20 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00575"
@@ -26098,12 +26094,16 @@
       "destination": "São Marcos",
       "time": "13:50",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Monsenhor",
       "school_only": true,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 13:50* Cohab IV X São Marcos Monsenhor",
       "sector_label": "Setor Aracruz",
       "id": "ar-00576"
@@ -26115,12 +26115,16 @@
       "destination": "São Marcos",
       "time": "14:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 14:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00577"
@@ -26132,12 +26136,16 @@
       "destination": "Vista Linda",
       "time": "14:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping + via Residencial Felicidade 2",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 14:20 Cohab IV X Vista Linda Shopping + Via Residencial Felicidade 2",
       "sector_label": "Setor Aracruz",
       "id": "ar-00578"
@@ -26149,12 +26157,16 @@
       "destination": "São Marcos",
       "time": "14:40",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 14:40 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00579"
@@ -26166,12 +26178,16 @@
       "destination": "São Marcos",
       "time": "15:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 15:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00580"
@@ -26183,12 +26199,16 @@
       "destination": "São Marcos",
       "time": "15:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 15:20 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00581"
@@ -26200,12 +26220,16 @@
       "destination": "São Marcos",
       "time": "16:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 16:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00582"
@@ -26217,12 +26241,16 @@
       "destination": "São Marcos",
       "time": "16:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 16:20 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00583"
@@ -26234,12 +26262,16 @@
       "destination": "São Marcos",
       "time": "16:50",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 16:50 Cohab IV X São Marcos Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00584"
@@ -26251,12 +26283,16 @@
       "destination": "São Marcos",
       "time": "17:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 17:20 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00585"
@@ -26268,12 +26304,16 @@
       "destination": "Cupido",
       "time": "17:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 17:30 Pólo Industrial X Cupido Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00586"
@@ -26285,12 +26325,16 @@
       "destination": "Cupido",
       "time": "18:10",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping + via Residencial Felicidade 2",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 18:10 Cohab IV X Cupido Shopping + Via Residencial Felicidade 2",
       "sector_label": "Setor Aracruz",
       "id": "ar-00587"
@@ -26302,12 +26346,16 @@
       "destination": "São Marcos",
       "time": "18:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 18:30 Cohab IV X São Marcos Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00588"
@@ -26319,12 +26367,16 @@
       "destination": "São Marcos",
       "time": "19:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping + Monsenhor",
       "school_only": true,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 19:30* Cohab IV X São Marcos Shopping + Monsenhor",
       "sector_label": "Setor Aracruz",
       "id": "ar-00589"
@@ -26336,12 +26388,16 @@
       "destination": "Vista Linda",
       "time": "21:20",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 21:20 Cohab IV X Vista Linda Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00590"
@@ -26353,12 +26409,16 @@
       "destination": "São Marcos",
       "time": "22:00",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 22:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00591"
@@ -26370,12 +26430,16 @@
       "destination": "São Marcos",
       "time": "22:30",
       "days": [
-        "sat"
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
+      "raw_section": "PÓLO INDUSTRIAL X COHAB IV X SÃO MARCOS X CUPIDO - SEGUNDA A SEXTA",
       "raw_line": "210 22:30 Cohab IX X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00592"
@@ -26846,13 +26910,12 @@
       "destination": "São Marcos",
       "time": "05:30",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
       "raw_line": "210 05:30 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00620"
@@ -26864,13 +26927,12 @@
       "destination": "São Marcos",
       "time": "06:00",
       "days": [
-        "sun",
-        "holiday"
+        "sat"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - SÁBADO",
       "raw_line": "210 06:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00621"
@@ -26882,16 +26944,13 @@
       "destination": "São Marcos",
       "time": "06:30",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 06:30 Cohab IV X São Marcos Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00622"
@@ -26903,16 +26962,13 @@
       "destination": "São Marcos",
       "time": "07:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 07:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00623"
@@ -26924,16 +26980,13 @@
       "destination": "Cupido",
       "time": "07:20",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 07:20 Cohab IV X Cupido Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00624"
@@ -26945,16 +26998,13 @@
       "destination": "São Marcos",
       "time": "07:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 07:40 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00625"
@@ -26966,16 +27016,13 @@
       "destination": "São Marcos",
       "time": "08:20",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 08:20 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00626"
@@ -26987,16 +27034,13 @@
       "destination": "São Marcos",
       "time": "08:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 08:40 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00627"
@@ -27008,16 +27052,13 @@
       "destination": "São Marcos",
       "time": "09:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 09:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00628"
@@ -27029,16 +27070,13 @@
       "destination": "São Marcos",
       "time": "09:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 09:40 Cohab IV X São Marcos Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00629"
@@ -27050,16 +27088,13 @@
       "destination": "São Marcos",
       "time": "10:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 10:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00630"
@@ -27071,16 +27106,13 @@
       "destination": "São Marcos",
       "time": "10:20",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 10:20 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00631"
@@ -27092,16 +27124,13 @@
       "destination": "São Marcos",
       "time": "11:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 11:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00632"
@@ -27113,16 +27142,13 @@
       "destination": "São Marcos",
       "time": "11:20",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 11:20 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00633"
@@ -27134,16 +27160,13 @@
       "destination": "Cupido",
       "time": "11:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 11:40 Cohab IV X Cupido Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00634"
@@ -27155,16 +27178,13 @@
       "destination": "São Marcos",
       "time": "12:20",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 12:20 Cohab IV X São Marcos Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00635"
@@ -27176,16 +27196,13 @@
       "destination": "São Marcos",
       "time": "12:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 12:40 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00636"
@@ -27197,16 +27214,13 @@
       "destination": "São Marcos",
       "time": "13:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 13:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00637"
@@ -27218,16 +27232,13 @@
       "destination": "São Marcos",
       "time": "14:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 14:00 Cohab IV X São Marcos Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00638"
@@ -27239,16 +27250,13 @@
       "destination": "São Marcos",
       "time": "15:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 15:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00639"
@@ -27260,16 +27268,13 @@
       "destination": "São Marcos",
       "time": "17:00",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 17:00 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00640"
@@ -27281,16 +27286,13 @@
       "destination": "Vista Linda",
       "time": "18:40",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Hospital",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 18:40 Cohab IV X Vista Linda Hospital",
       "sector_label": "Setor Aracruz",
       "id": "ar-00641"
@@ -27302,16 +27304,13 @@
       "destination": "São Marcos",
       "time": "20:30",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 20:30 Cohab IV X São Marcos Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00642"
@@ -27323,16 +27322,13 @@
       "destination": "Vista Linda",
       "time": "21:30",
       "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
+        "sun",
+        "holiday"
       ],
       "via": "Shopping",
       "school_only": false,
       "note": null,
-      "raw_section": null,
+      "raw_section": "COHAB IV X SÃO MARCOS X CUPIDO - DOMINGO E FERIADO",
       "raw_line": "210 21:30 Cohab IV X Vista Linda Shopping",
       "sector_label": "Setor Aracruz",
       "id": "ar-00643"
@@ -27828,7 +27824,7 @@
     },
     {
       "sector": "aracruz",
-      "line": "021",
+      "line": "210",
       "origin": "Cohab IV",
       "destination": "Limão",
       "time": "13:10",
@@ -27843,7 +27839,7 @@
       "school_only": false,
       "note": null,
       "raw_section": null,
-      "raw_line": "021 13:10 Cohab IV X Limão Via Bairro de Fátima + Potelinha",
+      "raw_line": "210 13:10 Cohab IV X Limão Via Bairro de Fátima + Potelinha",
       "sector_label": "Setor Aracruz",
       "id": "ar-00669"
     },
@@ -28646,11 +28642,11 @@
         "thu",
         "fri"
       ],
-      "via": null,
+      "via": "Marechal/santa Maria",
       "school_only": false,
       "note": null,
       "raw_section": null,
-      "raw_line": "11:00 Domingos Martins X Araguaia",
+      "raw_line": "11:00 Domingos Martins X Araguaia Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
       "id": "do-00709"
     },
@@ -28709,11 +28705,11 @@
         "thu",
         "fri"
       ],
-      "via": null,
+      "via": "Marechal/santa Maria",
       "school_only": false,
       "note": null,
       "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-      "raw_line": "05:40 Araguaia X Domingos Martins",
+      "raw_line": "05:40 Araguaia X Domingos Martins Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
       "id": "do-00712"
     },
@@ -29245,8 +29241,8 @@
     }
   ],
   "sourceUrls": {
-    "aracruz": "https://www.cordialturismo.com.br/portal/downloads/temp/horario_cordial_26_09_2026.pdf",
-    "sao_mateus": "https://www.cordialturismo.com.br/portal/downloads/temp/sm/horario_sao_mateus_27_11_2025.pdf",
-    "domingos_martins": "https://www.cordialturismo.com.br/portal/downloads/temp/dm/horarios_dm_28_10_2026.pdf"
+    "aracruz": "https://www.cordialturismo.com.br/portal/?ch_horario=6357",
+    "sao_mateus": "https://www.cordialturismo.com.br/portal/?ch_horario=6360",
+    "domingos_martins": "https://www.cordialturismo.com.br/portal/?ch_horario=6359"
   }
 }
