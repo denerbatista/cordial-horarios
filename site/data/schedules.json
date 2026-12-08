@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T01:44:45+00:00",
+  "generatedAt": "2026-12-08T23:26:55+00:00",
   "source": "web",
   "sectors": {
     "aracruz": {
       "label": "Setor Aracruz",
       "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6357",
       "trip_count": 680,
-      "text_hash": "532519425de2",
+      "text_hash": "482e23554a82",
       "trips": [
         {
           "sector": "aracruz",
@@ -13409,7 +13409,7 @@
       "label": "Setor São Mateus",
       "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6360",
       "trip_count": 16,
-      "text_hash": "da9570a2a771",
+      "text_hash": "7611f1a57f80",
       "trips": [
         {
           "sector": "sao_mateus",
@@ -13728,7 +13728,7 @@
       "label": "Setor Domingos Martins",
       "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6359",
       "trip_count": 43,
-      "text_hash": "bb4895391bdd",
+      "text_hash": "9c67d3b75b1e",
       "trips": [
         {
           "sector": "domingos_martins",
