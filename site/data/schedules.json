@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:57:08+00:00",
+  "generatedAt": "2026-12-17T17:51:08+00:00",
   "source": "web",
   "sectors": {
     "aracruz": {
       "label": "Setor Aracruz",
       "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6357",
       "trip_count": 680,
-      "text_hash": "482e23554a82",
+      "text_hash": "4f5e1f866de5",
       "trips": [
         {
           "sector": "aracruz",
