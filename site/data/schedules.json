@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T19:19:12+00:00",
+  "generatedAt": "2026-12-31T19:43:38+00:00",
   "source": "web",
   "sectors": {
     "aracruz": {
@@ -13727,30 +13727,9 @@
     "domingos_martins": {
       "label": "Setor Domingos Martins",
       "source_url": "https://www.cordialturismo.com.br/portal/?ch_horario=6359",
-      "trip_count": 43,
-      "text_hash": "9c67d3b75b1e",
+      "trip_count": 33,
+      "text_hash": "0bb96d87216f",
       "trips": [
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Domingos Martins",
-          "destination": "Marechal Floriano",
-          "time": "06:40",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Direto",
-          "school_only": false,
-          "note": null,
-          "raw_section": null,
-          "raw_line": "06:40 Domingos Martins X Marechal Floriano Direto",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00696"
-        },
         {
           "sector": "domingos_martins",
           "line": null,
@@ -13770,7 +13749,7 @@
           "raw_section": null,
           "raw_line": "09:00 Domingos Martins X Marechal Floriano Santa Isabel",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00697"
+          "id": "do-00696"
         },
         {
           "sector": "domingos_martins",
@@ -13791,49 +13770,7 @@
           "raw_section": null,
           "raw_line": "15:30 Domingos Martins X Marechal Floriano Direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00698"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Domingos Martins",
-          "destination": "Marechal Floriano",
-          "time": "16:40",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Direto",
-          "school_only": false,
-          "note": null,
-          "raw_section": null,
-          "raw_line": "16:40 Domingos Martins X Marechal Floriano Direto",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00699"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Marechal Floriano",
-          "destination": "Domingos Martins",
-          "time": "07:10",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Direto",
-          "school_only": false,
-          "note": null,
-          "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-          "raw_line": "07:10 Marechal Floriano X Domingos Martins Direto",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00700"
+          "id": "do-00697"
         },
         {
           "sector": "domingos_martins",
@@ -13854,7 +13791,7 @@
           "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
           "raw_line": "10:00 Marechal Floriano X Domingos Martins Santa Isabel",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00701"
+          "id": "do-00698"
         },
         {
           "sector": "domingos_martins",
@@ -13875,49 +13812,7 @@
           "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
           "raw_line": "15:50 Marechal Floriano X Domingos Martins Direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00702"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Marechal Floriano",
-          "destination": "Domingos Martins",
-          "time": "17:10",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Direto",
-          "school_only": false,
-          "note": null,
-          "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-          "raw_line": "17:10 Marechal Floriano X Domingos Martins Direto",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00703"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Domingos Martins",
-          "destination": "Marechal Floriano",
-          "time": "06:40",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Direto",
-          "school_only": false,
-          "note": null,
-          "raw_section": null,
-          "raw_line": "06:40 Domingos Martins X Marechal Floriano Direto",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00704"
+          "id": "do-00699"
         },
         {
           "sector": "domingos_martins",
@@ -13938,24 +13833,7 @@
           "raw_section": null,
           "raw_line": "09:00 Domingos Martins X Marechal Floriano Santa Isabel",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00705"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Marechal Floriano",
-          "destination": "Domingos Martins",
-          "time": "07:10",
-          "days": [
-            "sat"
-          ],
-          "via": "Direto",
-          "school_only": false,
-          "note": null,
-          "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SÁBADO",
-          "raw_line": "07:10 Marechal Floriano X Domingos Martins Direto",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00706"
+          "id": "do-00700"
         },
         {
           "sector": "domingos_martins",
@@ -13972,7 +13850,7 @@
           "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SÁBADO",
           "raw_line": "10:00 Marechal Floriano X Domingos Martins Santa Isabel",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00707"
+          "id": "do-00701"
         },
         {
           "sector": "domingos_martins",
@@ -13993,7 +13871,7 @@
           "raw_section": null,
           "raw_line": "07:10 Domingos Martins X Araguaia Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00708"
+          "id": "do-00702"
         },
         {
           "sector": "domingos_martins",
@@ -14014,28 +13892,7 @@
           "raw_section": null,
           "raw_line": "11:00 Domingos Martins X Araguaia Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00709"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Domingos Martins",
-          "destination": "Araguaia",
-          "time": "14:30",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Marechal/santa Maria",
-          "school_only": false,
-          "note": null,
-          "raw_section": null,
-          "raw_line": "14:30 Domingos Martins X Araguaia Marechal/Santa Maria",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00710"
+          "id": "do-00703"
         },
         {
           "sector": "domingos_martins",
@@ -14056,7 +13913,7 @@
           "raw_section": null,
           "raw_line": "17:10 Domingos Martins X Araguaia Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00711"
+          "id": "do-00704"
         },
         {
           "sector": "domingos_martins",
@@ -14077,7 +13934,7 @@
           "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
           "raw_line": "05:40 Araguaia X Domingos Martins Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00712"
+          "id": "do-00705"
         },
         {
           "sector": "domingos_martins",
@@ -14098,49 +13955,7 @@
           "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
           "raw_line": "08:30 Araguaia X Domingos Martins Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00713"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Araguaia",
-          "destination": "Domingos Martins",
-          "time": "12:00",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Marechal/santa Maria",
-          "school_only": false,
-          "note": null,
-          "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-          "raw_line": "12:00 Araguaia X Domingos Martins Marechal/Santa Maria",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00714"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Araguaia",
-          "destination": "Domingos Martins",
-          "time": "16:00",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Marechal/santa Maria",
-          "school_only": false,
-          "note": null,
-          "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-          "raw_line": "16:00 Araguaia X Domingos Martins Marechal/Santa Maria",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00715"
+          "id": "do-00706"
         },
         {
           "sector": "domingos_martins",
@@ -14161,14 +13976,14 @@
           "raw_section": null,
           "raw_line": "07:10 Domingos Martins X Araguaia Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00716"
+          "id": "do-00707"
         },
         {
           "sector": "domingos_martins",
           "line": null,
           "origin": "Domingos Martins",
           "destination": "Araguaia",
-          "time": "11:00",
+          "time": "11:30",
           "days": [
             "mon",
             "tue",
@@ -14180,30 +13995,9 @@
           "school_only": false,
           "note": null,
           "raw_section": null,
-          "raw_line": "11:00 Domingos Martins X Araguaia Marechal/Santa maria",
+          "raw_line": "11:30 Domingos Martins X Araguaia Marechal/Santa maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00717"
-        },
-        {
-          "sector": "domingos_martins",
-          "line": null,
-          "origin": "Domingos Martins",
-          "destination": "Araguaia",
-          "time": "14:30",
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "via": "Marechal/santa Maria",
-          "school_only": false,
-          "note": null,
-          "raw_section": null,
-          "raw_line": "14:30 Domingos Martins X Araguaia Marechal/Santa maria",
-          "sector_label": "Setor Domingos Martins",
-          "id": "do-00718"
+          "id": "do-00708"
         },
         {
           "sector": "domingos_martins",
@@ -14220,7 +14014,7 @@
           "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SÁBADO",
           "raw_line": "05:40 Araguaia X Domingos Martins Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00719"
+          "id": "do-00709"
         },
         {
           "sector": "domingos_martins",
@@ -14237,7 +14031,7 @@
           "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SÁBADO",
           "raw_line": "08:30 Araguaia X Domingos Martins Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00720"
+          "id": "do-00710"
         },
         {
           "sector": "domingos_martins",
@@ -14254,7 +14048,7 @@
           "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SÁBADO",
           "raw_line": "12:00 Araguaia X Domingos Martins Marechal/Santa Maria",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00721"
+          "id": "do-00711"
         },
         {
           "sector": "domingos_martins",
@@ -14275,7 +14069,7 @@
           "raw_section": null,
           "raw_line": "10:30 Domingos Martins X Peróbas Paraju/ Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00722"
+          "id": "do-00712"
         },
         {
           "sector": "domingos_martins",
@@ -14296,7 +14090,7 @@
           "raw_section": null,
           "raw_line": "16:10 Domingos Martins X Peróbas Paraju/Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00723"
+          "id": "do-00713"
         },
         {
           "sector": "domingos_martins",
@@ -14317,7 +14111,7 @@
           "raw_section": null,
           "raw_line": "18:00 Domingos Martins X Peróbas Paraju/Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00724"
+          "id": "do-00714"
         },
         {
           "sector": "domingos_martins",
@@ -14338,7 +14132,7 @@
           "raw_section": null,
           "raw_line": "05:50 Peróbas X Domingos Martins Paraju/ Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00725"
+          "id": "do-00715"
         },
         {
           "sector": "domingos_martins",
@@ -14359,7 +14153,7 @@
           "raw_section": null,
           "raw_line": "06:30 Peróbas X Domingos Martins Paraju/Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00726"
+          "id": "do-00716"
         },
         {
           "sector": "domingos_martins",
@@ -14380,7 +14174,7 @@
           "raw_section": null,
           "raw_line": "13:00 Peróbas X Domingos Martins Paraju/Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00727"
+          "id": "do-00717"
         },
         {
           "sector": "domingos_martins",
@@ -14401,7 +14195,7 @@
           "raw_section": null,
           "raw_line": "12:30 Domingos Martins X Peróbas Paraju/Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00728"
+          "id": "do-00718"
         },
         {
           "sector": "domingos_martins",
@@ -14422,7 +14216,7 @@
           "raw_section": null,
           "raw_line": "05:50 Peróbas X Domingos Martins Paraju/Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00729"
+          "id": "do-00719"
         },
         {
           "sector": "domingos_martins",
@@ -14443,7 +14237,7 @@
           "raw_section": "DOMINGOS MARTINS X SANTA ISABEL - SEGUNDA X SEXTA FEIRA",
           "raw_line": "09:00 Domingos Martins X Santa Isabel Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00730"
+          "id": "do-00720"
         },
         {
           "sector": "domingos_martins",
@@ -14464,7 +14258,7 @@
           "raw_section": null,
           "raw_line": "10:10 Santa Isabel X Domingos Martins Direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00731"
+          "id": "do-00721"
         },
         {
           "sector": "domingos_martins",
@@ -14481,7 +14275,7 @@
           "raw_section": "DOMINGOS MARTINS X SANTA ISABEL - SÁBADO",
           "raw_line": "09:00 Domingos Martins X Santa Isabel Marechal",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00732"
+          "id": "do-00722"
         },
         {
           "sector": "domingos_martins",
@@ -14502,7 +14296,7 @@
           "raw_section": null,
           "raw_line": "10:10 Santa Isabel X Domingos Martins Direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00733"
+          "id": "do-00723"
         },
         {
           "sector": "domingos_martins",
@@ -14523,7 +14317,7 @@
           "raw_section": null,
           "raw_line": "11:00 Domingos Martins X Melgaço direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00734"
+          "id": "do-00724"
         },
         {
           "sector": "domingos_martins",
@@ -14544,7 +14338,7 @@
           "raw_section": null,
           "raw_line": "17:15 Domingos Martins X Melgaço direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00735"
+          "id": "do-00725"
         },
         {
           "sector": "domingos_martins",
@@ -14565,7 +14359,7 @@
           "raw_section": "MELGAÇO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
           "raw_line": "06:00 Melgaço X Domingos Martins direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00736"
+          "id": "do-00726"
         },
         {
           "sector": "domingos_martins",
@@ -14586,7 +14380,7 @@
           "raw_section": null,
           "raw_line": "12:10 Domingos Martins X Melgaço direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00737"
+          "id": "do-00727"
         },
         {
           "sector": "domingos_martins",
@@ -14603,12 +14397,12 @@
           "raw_section": "MELGAÇO X DOMINGOS MARTINS - SÁBADO",
           "raw_line": "06:00 Melgaço X Domingos Martins direto",
           "sector_label": "Setor Domingos Martins",
-          "id": "do-00738"
+          "id": "do-00728"
         }
       ]
     }
   },
-  "totalTrips": 739,
+  "totalTrips": 729,
   "places": [
     "Aracruz",
     "Araguaia",
@@ -28369,27 +28163,6 @@
       "line": null,
       "origin": "Domingos Martins",
       "destination": "Marechal Floriano",
-      "time": "06:40",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Direto",
-      "school_only": false,
-      "note": null,
-      "raw_section": null,
-      "raw_line": "06:40 Domingos Martins X Marechal Floriano Direto",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00696"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Domingos Martins",
-      "destination": "Marechal Floriano",
       "time": "09:00",
       "days": [
         "mon",
@@ -28404,7 +28177,7 @@
       "raw_section": null,
       "raw_line": "09:00 Domingos Martins X Marechal Floriano Santa Isabel",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00697"
+      "id": "do-00696"
     },
     {
       "sector": "domingos_martins",
@@ -28425,49 +28198,7 @@
       "raw_section": null,
       "raw_line": "15:30 Domingos Martins X Marechal Floriano Direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00698"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Domingos Martins",
-      "destination": "Marechal Floriano",
-      "time": "16:40",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Direto",
-      "school_only": false,
-      "note": null,
-      "raw_section": null,
-      "raw_line": "16:40 Domingos Martins X Marechal Floriano Direto",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00699"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Marechal Floriano",
-      "destination": "Domingos Martins",
-      "time": "07:10",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Direto",
-      "school_only": false,
-      "note": null,
-      "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-      "raw_line": "07:10 Marechal Floriano X Domingos Martins Direto",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00700"
+      "id": "do-00697"
     },
     {
       "sector": "domingos_martins",
@@ -28488,7 +28219,7 @@
       "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
       "raw_line": "10:00 Marechal Floriano X Domingos Martins Santa Isabel",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00701"
+      "id": "do-00698"
     },
     {
       "sector": "domingos_martins",
@@ -28509,49 +28240,7 @@
       "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
       "raw_line": "15:50 Marechal Floriano X Domingos Martins Direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00702"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Marechal Floriano",
-      "destination": "Domingos Martins",
-      "time": "17:10",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Direto",
-      "school_only": false,
-      "note": null,
-      "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-      "raw_line": "17:10 Marechal Floriano X Domingos Martins Direto",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00703"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Domingos Martins",
-      "destination": "Marechal Floriano",
-      "time": "06:40",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Direto",
-      "school_only": false,
-      "note": null,
-      "raw_section": null,
-      "raw_line": "06:40 Domingos Martins X Marechal Floriano Direto",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00704"
+      "id": "do-00699"
     },
     {
       "sector": "domingos_martins",
@@ -28572,24 +28261,7 @@
       "raw_section": null,
       "raw_line": "09:00 Domingos Martins X Marechal Floriano Santa Isabel",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00705"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Marechal Floriano",
-      "destination": "Domingos Martins",
-      "time": "07:10",
-      "days": [
-        "sat"
-      ],
-      "via": "Direto",
-      "school_only": false,
-      "note": null,
-      "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SÁBADO",
-      "raw_line": "07:10 Marechal Floriano X Domingos Martins Direto",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00706"
+      "id": "do-00700"
     },
     {
       "sector": "domingos_martins",
@@ -28606,7 +28278,7 @@
       "raw_section": "MARECHAL FLORIANO X DOMINGOS MARTINS - SÁBADO",
       "raw_line": "10:00 Marechal Floriano X Domingos Martins Santa Isabel",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00707"
+      "id": "do-00701"
     },
     {
       "sector": "domingos_martins",
@@ -28627,7 +28299,7 @@
       "raw_section": null,
       "raw_line": "07:10 Domingos Martins X Araguaia Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00708"
+      "id": "do-00702"
     },
     {
       "sector": "domingos_martins",
@@ -28648,28 +28320,7 @@
       "raw_section": null,
       "raw_line": "11:00 Domingos Martins X Araguaia Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00709"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Domingos Martins",
-      "destination": "Araguaia",
-      "time": "14:30",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Marechal/santa Maria",
-      "school_only": false,
-      "note": null,
-      "raw_section": null,
-      "raw_line": "14:30 Domingos Martins X Araguaia Marechal/Santa Maria",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00710"
+      "id": "do-00703"
     },
     {
       "sector": "domingos_martins",
@@ -28690,7 +28341,7 @@
       "raw_section": null,
       "raw_line": "17:10 Domingos Martins X Araguaia Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00711"
+      "id": "do-00704"
     },
     {
       "sector": "domingos_martins",
@@ -28711,7 +28362,7 @@
       "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
       "raw_line": "05:40 Araguaia X Domingos Martins Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00712"
+      "id": "do-00705"
     },
     {
       "sector": "domingos_martins",
@@ -28732,49 +28383,7 @@
       "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
       "raw_line": "08:30 Araguaia X Domingos Martins Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00713"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Araguaia",
-      "destination": "Domingos Martins",
-      "time": "12:00",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Marechal/santa Maria",
-      "school_only": false,
-      "note": null,
-      "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-      "raw_line": "12:00 Araguaia X Domingos Martins Marechal/Santa Maria",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00714"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Araguaia",
-      "destination": "Domingos Martins",
-      "time": "16:00",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Marechal/santa Maria",
-      "school_only": false,
-      "note": null,
-      "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
-      "raw_line": "16:00 Araguaia X Domingos Martins Marechal/Santa Maria",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00715"
+      "id": "do-00706"
     },
     {
       "sector": "domingos_martins",
@@ -28795,14 +28404,14 @@
       "raw_section": null,
       "raw_line": "07:10 Domingos Martins X Araguaia Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00716"
+      "id": "do-00707"
     },
     {
       "sector": "domingos_martins",
       "line": null,
       "origin": "Domingos Martins",
       "destination": "Araguaia",
-      "time": "11:00",
+      "time": "11:30",
       "days": [
         "mon",
         "tue",
@@ -28814,30 +28423,9 @@
       "school_only": false,
       "note": null,
       "raw_section": null,
-      "raw_line": "11:00 Domingos Martins X Araguaia Marechal/Santa maria",
+      "raw_line": "11:30 Domingos Martins X Araguaia Marechal/Santa maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00717"
-    },
-    {
-      "sector": "domingos_martins",
-      "line": null,
-      "origin": "Domingos Martins",
-      "destination": "Araguaia",
-      "time": "14:30",
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "via": "Marechal/santa Maria",
-      "school_only": false,
-      "note": null,
-      "raw_section": null,
-      "raw_line": "14:30 Domingos Martins X Araguaia Marechal/Santa maria",
-      "sector_label": "Setor Domingos Martins",
-      "id": "do-00718"
+      "id": "do-00708"
     },
     {
       "sector": "domingos_martins",
@@ -28854,7 +28442,7 @@
       "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SÁBADO",
       "raw_line": "05:40 Araguaia X Domingos Martins Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00719"
+      "id": "do-00709"
     },
     {
       "sector": "domingos_martins",
@@ -28871,7 +28459,7 @@
       "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SÁBADO",
       "raw_line": "08:30 Araguaia X Domingos Martins Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00720"
+      "id": "do-00710"
     },
     {
       "sector": "domingos_martins",
@@ -28888,7 +28476,7 @@
       "raw_section": "ARAGUAIA X DOMINGOS MARTINS - SÁBADO",
       "raw_line": "12:00 Araguaia X Domingos Martins Marechal/Santa Maria",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00721"
+      "id": "do-00711"
     },
     {
       "sector": "domingos_martins",
@@ -28909,7 +28497,7 @@
       "raw_section": null,
       "raw_line": "10:30 Domingos Martins X Peróbas Paraju/ Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00722"
+      "id": "do-00712"
     },
     {
       "sector": "domingos_martins",
@@ -28930,7 +28518,7 @@
       "raw_section": null,
       "raw_line": "16:10 Domingos Martins X Peróbas Paraju/Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00723"
+      "id": "do-00713"
     },
     {
       "sector": "domingos_martins",
@@ -28951,7 +28539,7 @@
       "raw_section": null,
       "raw_line": "18:00 Domingos Martins X Peróbas Paraju/Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00724"
+      "id": "do-00714"
     },
     {
       "sector": "domingos_martins",
@@ -28972,7 +28560,7 @@
       "raw_section": null,
       "raw_line": "05:50 Peróbas X Domingos Martins Paraju/ Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00725"
+      "id": "do-00715"
     },
     {
       "sector": "domingos_martins",
@@ -28993,7 +28581,7 @@
       "raw_section": null,
       "raw_line": "06:30 Peróbas X Domingos Martins Paraju/Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00726"
+      "id": "do-00716"
     },
     {
       "sector": "domingos_martins",
@@ -29014,7 +28602,7 @@
       "raw_section": null,
       "raw_line": "13:00 Peróbas X Domingos Martins Paraju/Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00727"
+      "id": "do-00717"
     },
     {
       "sector": "domingos_martins",
@@ -29035,7 +28623,7 @@
       "raw_section": null,
       "raw_line": "12:30 Domingos Martins X Peróbas Paraju/Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00728"
+      "id": "do-00718"
     },
     {
       "sector": "domingos_martins",
@@ -29056,7 +28644,7 @@
       "raw_section": null,
       "raw_line": "05:50 Peróbas X Domingos Martins Paraju/Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00729"
+      "id": "do-00719"
     },
     {
       "sector": "domingos_martins",
@@ -29077,7 +28665,7 @@
       "raw_section": "DOMINGOS MARTINS X SANTA ISABEL - SEGUNDA X SEXTA FEIRA",
       "raw_line": "09:00 Domingos Martins X Santa Isabel Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00730"
+      "id": "do-00720"
     },
     {
       "sector": "domingos_martins",
@@ -29098,7 +28686,7 @@
       "raw_section": null,
       "raw_line": "10:10 Santa Isabel X Domingos Martins Direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00731"
+      "id": "do-00721"
     },
     {
       "sector": "domingos_martins",
@@ -29115,7 +28703,7 @@
       "raw_section": "DOMINGOS MARTINS X SANTA ISABEL - SÁBADO",
       "raw_line": "09:00 Domingos Martins X Santa Isabel Marechal",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00732"
+      "id": "do-00722"
     },
     {
       "sector": "domingos_martins",
@@ -29136,7 +28724,7 @@
       "raw_section": null,
       "raw_line": "10:10 Santa Isabel X Domingos Martins Direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00733"
+      "id": "do-00723"
     },
     {
       "sector": "domingos_martins",
@@ -29157,7 +28745,7 @@
       "raw_section": null,
       "raw_line": "11:00 Domingos Martins X Melgaço direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00734"
+      "id": "do-00724"
     },
     {
       "sector": "domingos_martins",
@@ -29178,7 +28766,7 @@
       "raw_section": null,
       "raw_line": "17:15 Domingos Martins X Melgaço direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00735"
+      "id": "do-00725"
     },
     {
       "sector": "domingos_martins",
@@ -29199,7 +28787,7 @@
       "raw_section": "MELGAÇO X DOMINGOS MARTINS - SEGUNDA X SEXTA FEIRA",
       "raw_line": "06:00 Melgaço X Domingos Martins direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00736"
+      "id": "do-00726"
     },
     {
       "sector": "domingos_martins",
@@ -29220,7 +28808,7 @@
       "raw_section": null,
       "raw_line": "12:10 Domingos Martins X Melgaço direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00737"
+      "id": "do-00727"
     },
     {
       "sector": "domingos_martins",
@@ -29237,7 +28825,7 @@
       "raw_section": "MELGAÇO X DOMINGOS MARTINS - SÁBADO",
       "raw_line": "06:00 Melgaço X Domingos Martins direto",
       "sector_label": "Setor Domingos Martins",
-      "id": "do-00738"
+      "id": "do-00728"
     }
   ],
   "sourceUrls": {
